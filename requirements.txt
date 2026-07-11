@@ -1,0 +1,7 @@
+opencv-python
+ultralytics
+SQLAlchemy==2.0.45
+fastapi
+uvicorn
+python-multipart
+pillow

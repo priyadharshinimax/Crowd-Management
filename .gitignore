@@ -1,0 +1,10 @@
+.venv/
+data/
+__pycache__/
+*.pyc
+runs/
+*.pt
+*.db
+.env
+frontend/.env
+node_modules/
